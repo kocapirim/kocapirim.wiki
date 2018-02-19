@@ -1,1 +1,1 @@
-Welcome to the kocapirim wiki!
+pırımlar coin e hoş geldiniz
